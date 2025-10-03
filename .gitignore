@@ -1,0 +1,8 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+WebApplication1/appsettings.Development.json
+WebApplication1/Internal/
+.idea/

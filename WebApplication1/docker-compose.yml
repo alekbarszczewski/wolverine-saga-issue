@@ -1,0 +1,15 @@
+name: critter_test
+services:
+  postgres:
+    image: postgres:16.2-alpine
+    ports:
+      - "5552:5432"
+    environment:
+      POSTGRES_USER: critter_test
+      POSTGRES_PASSWORD: critter_test
+      POSTGRES_DB: critter_test
+    volumes:
+      - pg_db:/var/lib/postgresql/data
+volumes:
+  pg_db:
+
